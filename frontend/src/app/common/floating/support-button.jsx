@@ -11,7 +11,7 @@ function SupportFloatingButton() {
                 <i className="fas fa-headset"></i>
                 <span>Support</span>
             </NavLink>
-            <style jsx>{`
+            <style>{`
                 .support-floating-btn {
                     position: fixed;
                     bottom: 20px;

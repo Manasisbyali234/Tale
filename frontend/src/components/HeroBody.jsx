@@ -562,7 +562,7 @@ const HeroBody = ({ onSearch }) => {
           </div>
         </div>
         
-        <style jsx>{`
+        <style>{`
           @keyframes scroll-categories {
             from {
               transform: translateX(0);

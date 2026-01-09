@@ -165,7 +165,8 @@ app.use(cors({
     'Keep-Alive',
     'X-Requested-With',
     'If-Modified-Since',
-    'X-CSRF-Token'
+    'X-CSRF-Token',
+    'expires'
   ],
   exposedHeaders: ['Content-Length', 'X-Foo', 'X-Bar'],
   maxAge: 86400 // 24 hours
@@ -274,7 +275,7 @@ app.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', req.headers.origin || '*');
   res.header('Access-Control-Allow-Credentials', 'true');
   res.header('Access-Control-Allow-Methods', 'GET,PUT,POST,DELETE,PATCH,OPTIONS,HEAD');
-  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization, Cache-Control, pragma');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization, Cache-Control, pragma, expires');
   res.header('Access-Control-Max-Age', '86400');
   
   // Handle preflight requests
